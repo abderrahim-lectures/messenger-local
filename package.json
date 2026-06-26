@@ -1,0 +1,21 @@
+{
+  "name": "messenger-local",
+  "version": "1.0.0",
+  "description": "Messenger – offline-capable local build of the delivery game.",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev":   "node src/server.js",
+    "test":  "node --test tests/server.test.js tests/debug.test.js tests/avatar.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
